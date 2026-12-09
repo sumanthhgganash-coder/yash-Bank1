@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>YASH BANK</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 1. SPLASH SCREEN - Like Java Splash -->
+<div id="splash" class="screen splash">
+  <h1>YASH</h1>
+  <h2>BANK</h2>
+  <p>Loading your secure banking...</p>
+</div>
+
+<!-- 2. WELCOME SCREEN -->
+<div id="welcome" class="screen hidden">
+  <p>Welcome to</p>
+  <h1 class="title">YASH BANK</h1>
+  <p>Banking Made Simple & Safe</p>
+  <button class="green" onclick="show('register')">CREATE NEW ACCOUNT</button>
+  <button class="blue" onclick="show('login')">LOGIN TO ACCOUNT</button>
+  <p>Demo App for College Project</p>
+</div>
+
+<!-- 3. REGISTER SCREEN -->
+<div id="register" class="screen hidden">
+  <h1 class="title">Create Account</h1>
+  <label>Full Name:</label>
+  <input id="regName" placeholder="e.g. Yash">
+  <label>Account No:</label>
+  <input id="regAcc" placeholder="e.g. 1234">
+  <label>PIN (4 digit):</label>
+  <input id="regPin" type="password" placeholder="1234">
+  <label>First Deposit:</label>
+  <input id="regAmt" type="number" placeholder="5000">
+  <button class="green" onclick="register()">CREATE ACCOUNT</button>
+  <button class="greyBtn" onclick="show('welcome')">BACK</button>
+</div>
+
+<!-- 4. LOGIN SCREEN -->
+<div id="login" class="screen hidden">
+  <h1 class="title">Login</h1>
+  <label>Account No:</label>
+  <input id="loginAcc" placeholder="1234">
+  <label>PIN:</label>
+  <input id="loginPin" type="password" placeholder="1234">
+  <button class="blue" onclick="login()">LOGIN</button>
+  <button class="greyBtn" onclick="show('welcome')">BACK</button>
+</div>
+
+<!-- 5. DASHBOARD SCREEN -->
+<div id="dash" class="screen hidden">
+  <div class="top">
+    <h2 id="welcomeLabel">Hello, User</h2>
+    <p id="dashName">Account: 1234</p>
+    <h2 id="dashBal">Balance: Rs. 0</h2>
+  </div>
+  <input id="amtField" type="number" placeholder="Enter Amount">
+  <button class="green" onclick="deposit()">DEPOSIT</button>
+  <button class="orange" onclick="withdraw()">WITHDRAW</button>
+  <button class="purple" onclick="checkBal()">CHECK BALANCE</button>
+  <button class="lightblue" onclick="statement()">MINI STATEMENT</button>
+  <p id="msg"></p>
+  <button class="red" onclick="show('welcome')">LOGOUT</button>
+  <p>YASH BANK - Your Money is Safe</p>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
